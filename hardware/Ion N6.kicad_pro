@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "filename": "Ion N6.kicad_pro",
+    "version": 3
+  },
+  "schematic": {
+    "page_layout_descr_file": "${KIPRJMOD}/source-border.kicad_wks",
+    "bus_aliases": {},
+    "legacy_lib_dir": "",
+    "legacy_lib_list": [],
+    "top_level_sheets": [
+      {
+        "filename": "Ion N6.kicad_sch",
+        "name": "Ion N6",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ]
+  },
+  "sheets": [],
+  "text_variables": {}
+}
