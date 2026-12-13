@@ -3,7 +3,7 @@
   <img src="images/ion-n6-signature.svg" width="232" alt="Ion N6 by Coulomb">
 </picture></p>
 <p align="center"><strong>Embedded vision and on-device inference</strong><br>Designed by Anas Wagih</p>
-<p align="center"><a href="docs/Ion-N6-Datasheet.pdf">Datasheet · Rev 12</a> · <a href="docs/Ion-N6-Schematics.pdf">Schematics</a> · <a href="enclosure/">Enclosure</a> · <a href="LICENSE">CERN-OHL-S-2.0</a></p>
+<p align="center"><a href="docs/Ion-N6-Datasheet.pdf">Datasheet · Rev 13</a> · <a href="docs/Ion-N6-Schematics.pdf">Schematics</a> · <a href="enclosure/">Enclosure</a> · <a href="LICENSE">CERN-OHL-S-2.0</a></p>
 
 <p align="center"><img src="images/ion-n6-hero.png" alt="Black Ion N6 board showing the processor, camera connector and USB-C port" width="680"></p>
 
@@ -11,7 +11,7 @@
 
 Ion N6 is a 57 × 35 mm development board built around the STM32N657. It connects a two-lane CSI-2 camera to an Arm Cortex-M55 processor and Neural-ART accelerator. A parallel RGB port drives a display, while the onboard microphone and motion sensors support audio and movement projects.
 
-**Coulomb Team** · **Datasheet Rev 12** · **Six schematic sheets**
+**Coulomb Team** · **Datasheet Rev 13** · **Six schematic sheets**
 
 Start with the [engineering index](docs/Ion-N6-Schematics.pdf). Follow the section codes to trace a circuit, or use the J5 table to map an expansion contact to its STM32N6 ball.
 
