@@ -1,59 +1,19 @@
 # Ion N6 enclosure
 
-![Released case with the Ion N6 board installed](renders/case.png)
+<p align="center"><a href="facet/"><img src="facet/renders/assembled.png" width="650" alt="Two-piece Facet enclosure for Ion N6"></a></p>
 
-A two-piece case for the 57 × 35 mm Ion N6. The lid carries two flexible button arms, cut-through lettering, separate header windows and a side entrance for the battery lead. The narrow camera ribbon enters above the board and the wide display ribbon enters below it.
+## Facet · current design
 
-## What to print
+The signal red faceplate and carbon tray fit the 57 × 35 mm Ion N6. The case has integral RESET and USER keys, a C+ vent, a side battery inlet and a shared end for both ribbon cables.
 
-| Quantity | File | Orientation |
-| --- | --- | --- |
-| 1 | [Canopy STL](print/canopy.stl) | Exterior lettering against the build plate |
-| 1 | [Cradle STL](print/cradle.stl) | Flat exterior against the build plate |
+**[Print and assembly guide](facet/)** · [Faceplate STEP](facet/face.step) · [Tray STEP](facet/tray.step) · [Fit checks](facet/fit.json) · [Editable source](facet/facet.py)
 
-Use millimetres and 100% scale. If you printed the black cradle from the previous two-piece version, only the signal red canopy needs reprinting. The gallery shows a signal red canopy and a black cradle. Start with PETG, a 0.4 mm nozzle, 0.20 mm layers and three perimeters. Inspect the first layer in the slicer. Both button slots and the small stencil letters must remain open. Keep support out of the flexure slots. The nominal outer dimensions are 64 × 43 × 16.8 mm.
+| Button and header access | Camera and display end |
+| :---: | :---: |
+| ![Controls](facet/renders/controls.png) | ![Ribbon exits](facet/renders/ribbons.png) |
 
-## Assembly
+Print one face and one tray from **facet/**. Both are supplied exterior down. Use four M1.6 × 16 mm machine screws and four M1.6 nuts.
 
-1. Gather four M1.6 × 20 mm machine screws and four M1.6 nuts. With power disconnected, pass the screws through the cradle from below.
-2. Lower the PCB onto the four supports. The slim camera connector J1 and battery connector CN2 face up. The wide display connector J2 faces the cradle. Align all four holes before placing the lid.
-3. Feed the display flex through the underside service opening and the camera flex through the upper opening. Open each latch, seat the flex squarely with the contacts oriented for its connector, then close the latch. Leave slack for servicing.
-4. Lower the canopy and fit the nuts. Tighten evenly until retained. Check for PCB bow and for button preload. Insert the battery lead horizontally through the side opening; verify lead polarity against CN2 pin 1 (VBAT) and pin 2 (GND).
+## Earlier two-piece enclosure
 
-![Upper header and press tips](renders/top.png)
-
-## Views with the board installed
-
-![Six orthographic views, installed assembly and ribbon connector close-ups](renders/service-views.jpg)
-
-[Top](renders/top.png) · [Underside](renders/underside.png) · [USB end](renders/left.png) · [Ribbon end](renders/right.png) · [Battery side](renders/north.png) · [Opposite side](renders/south.png)
-
-## Operating the buttons
-
-With USB-C on your left and the lettering upright, **press the left end of the upper arm beside RESET** to assert the MCU reset. **Press the right end of the lower arm beside USER** for the application input. The labeled areas belong to the fixed lid. Each moving tip pushes its switch through a tapered internal boss. USER behavior is defined by the installed firmware.
-
-On the first print, disconnect power and use a continuity meter across each switch’s normally open contacts. Both must be open at rest. Press either arm, verify closure, then release and verify it opens again while the other switch stays open. The modeled gap is 0.31 mm before contact and the travel stop has 0.70 mm nominal clearance. Actual feel depends on print dimensions and screw tension.
-
-[Button close-up](renders/legends.png) · [Battery entrance](renders/battery-side.png) · [Inside the lid](renders/canopy-inside.png) · [Inside the cradle](renders/cradle-inside.png)
-
-## Designing a different case
-
-Use the [two-piece STEP assembly](cad/assembly.step) with the [dimensioned drawings on pages 47–48](../docs/Ion-N6-Datasheet.pdf#page=47). Hole centres are 51.95 × 31.15 mm apart. PCB drills are Ø1.80 mm; printed case bores are Ø2.00 mm. The upper header window is 30.95 × 4.15 mm, the lower one 41.11 × 4.15 mm, and the revised battery rail relief is 11.20 mm wide.
-
-## Plug and ribbon access
-
-The USB end is open between the face plates. A 13.50 × 7.50 mm rectangular gauge clears the case up to the socket face. The battery entry clears a 9.00 × 6.50 mm gauge up to the JST header, with more than 8 mm of straight travel outside the mouth. Cable overmoulds and strain reliefs vary.
-
-The camera service opening is 16.30 mm wide, centred on J1, and extends 11.80 mm inward from the right case edge. The camera and LCD ribbons both enter from this edge. J1 accepts the ribbon on its bottom contacts. Identify pin 1 at both ends before applying power.
-
-The nominal J1 model spans 15.10 mm across the housing. The canopy gives it 0.60 mm per side. A 11.55 mm wide straight ribbon gauge and a vertical latch access gauge clear the case and surrounding component models. All 158 fitted models clear both printed pieces. Check actual ribbon seating, cable orientation and latch operation on a printed first article. [Fit report](fit.json)
-
-[USB end](renders/usb-end.png) · [Battery entry](renders/battery-side.png) · [Camera latch](renders/camera-service.png) · [LCD latch](renders/display-service.png) · [Underside](renders/underside.png)
-
-The camera, display and battery mount externally.
-
-Rebuild using Sculta 0.4.6 and Python 3 from this directory:
-
-```sh
-python3 source/build.py --sculta /path/to/sculta
-```
+For replacement parts, the original rounded case remains in `cad/`, `print/`, `renders/` and `source/` with its own `fit.json`. [Original assembly guide and parts](https://github.com/CoulombOS/Coulomb-Ion-N6/tree/6a3c57528d2a4b3ab967b425ef49c33851b74906/enclosure). Keep the original 20 mm fasteners and shells together. The two revisions use different fastener seats and mating edges.
