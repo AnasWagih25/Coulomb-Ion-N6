@@ -56,13 +56,19 @@ With the component side up and USB-C on the left, both flex cables enter from th
 | :---: | :---: |
 | [![Top and bottom populations separated from the PCB](images/exploded-assembly.png)](images/exploded-assembly.png) | [![Processor, memory and connectors raised above their land patterns](images/exploded-packages.png)](images/exploded-packages.png) |
 
-Signal red highlights the processor, memory and sensors. Ivory identifies connectors and dark red marks selected power components. These are exploded CAD illustrations. Use the assembled views above to identify the connectors.
+The left view separates both component layers from the board. The right view lifts the processor, memory, USB-C, battery and camera connectors. Use the assembled views for part locations.
 
-## Printable enclosure
+## Facet enclosure
 
-<a href="enclosure/"><img src="enclosure/renders/case.png" alt="Ion N6 enclosure with two integral button arms and cut-through lettering" width="580"></a>
+<p align="center"><a href="enclosure/facet/"><img src="enclosure/facet/renders/assembled.png" alt="Ion N6 in the signal red and carbon Facet case" width="650"></a></p>
 
-The 64 × 43 × 16.8 mm case prints in two parts. Integral arms press RESET and USER, and a side opening accepts the battery lead. Upper and lower service openings expose the camera and LCD latches, while four M1.6 through-bolts locate the board. [Print files, renders and assembly guide](enclosure/)
+The 64 × 43 × 16.8 mm enclosure prints in two pieces. Press the upper arm for RESET and the lower arm for USER. Connect USB-C on the left and feed the camera and LCD ribbons from the right. The battery lead enters through the side.
+
+| USB-C and battery access | Inside the case |
+| :---: | :---: |
+| ![Port view](enclosure/facet/renders/ports.png) | [![Exploded case view](enclosure/facet/renders/exploded.png)](enclosure/facet/) |
+
+**[Print and assembly guide](enclosure/facet/)** · [Face](enclosure/facet/face.step) · [Tray](enclosure/facet/tray.step) · [Fit checks](enclosure/facet/fit.json)
 
 ## Read the schematics
 
