@@ -1,0 +1,93 @@
+{
+  "units": "mm, mm2, mm3",
+  "design_parameter": {
+    "width": 64,
+    "depth": 43,
+    "height": 16.8,
+    "roof": 2,
+    "floor": 2,
+    "wall": 1.8,
+    "board_z": 6.6,
+    "pcb": 1.6,
+    "bore": 2.1,
+    "nut_flats": 3.5,
+    "nut_depth": 2.4,
+    "head_recess": 0.4,
+    "spring": 1.2,
+    "contact_z": 11.0,
+    "stop_gap": 0.7,
+    "seam_z": 7.4,
+    "build_area": 100.0
+  },
+  "features": {
+    "hole_centres": [
+      [
+        -25.975,
+        -15.575
+      ],
+      [
+        -25.975,
+        15.575
+      ],
+      [
+        25.975,
+        -15.575
+      ],
+      [
+        25.975,
+        15.575
+      ]
+    ],
+    "switch_centres": [
+      [
+        -8.78,
+        8.22
+      ],
+      [
+        -8.78,
+        -8.22
+      ]
+    ],
+    "camera_width": 16.3,
+    "lcd_main_width": 26.5,
+    "header_centres": [
+      [
+        2.58,
+        13.82
+      ],
+      [
+        -2.5,
+        -13.82
+      ]
+    ],
+    "microphone": [
+      17.1,
+      -4.1
+    ],
+    "status_led": [
+      -22.63,
+      9.72
+    ],
+    "battery_axis_x": -16.86
+  },
+  "geometry": {
+    "tray": {
+      "volume": 5678.896,
+      "area": 7176.136,
+      "size": [
+        64.0,
+        43.0,
+        7.4
+      ]
+    },
+    "face": {
+      "volume": 5964.539,
+      "area": 8063.08,
+      "size": [
+        64.0,
+        43.0,
+        9.4
+      ]
+    }
+  }
+}
