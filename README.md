@@ -2,7 +2,7 @@
   <source media="(prefers-color-scheme: dark)" srcset="images/ion-n6-reverse.svg">
   <img src="images/ion-n6-signature.svg" width="232" alt="Ion N6 by Coulomb">
 </picture></p>
-<p align="center"><strong>Embedded vision and on-device inference</strong><br>Designed by Anas Wagih</p>
+<p align="center"><strong>Embedded vision and on-device inference</strong><br>Designed by Coulomb</p>
 <p align="center"><a href="docs/Ion-N6-Datasheet.pdf">Datasheet · Rev 13</a> · <a href="docs/Ion-N6-Schematics.pdf">Schematics</a> · <a href="enclosure/">Enclosure</a> · <a href="LICENSE">CERN-OHL-S-2.0</a></p>
 
 <p align="center"><img src="images/ion-n6-hero.png" alt="Black Ion N6 board showing the processor, camera connector and USB-C port" width="680"></p>
