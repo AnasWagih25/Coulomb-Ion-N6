@@ -1,77 +1,58 @@
-# Facet · Ion N6
+# Facet 3010 • flush intake
 
-<p align="center"><img src="renders/assembled.png" width="660" alt="Ion N6 with a signal red C+ face and carbon black tray"></p>
+**Ion N6 D32 · 17 December 2026 · Engineering fit study**
 
-**64 × 43 × 16.8 mm** shell · **2 prints** · **4 screws** · **about 15 g** of solid PETG
+<p align="center"><img width="670" src="renders/assembled.png" alt="Graphite lid with flush diagonal air slots and an inset C+ mark above a red exhaust band and black tray"></p>
 
-The faceplate carries two flexible keys and the Coulomb mark. Five slots vent the processor area. The tray leaves the debug connector and display latch accessible from below. Both ribbons exit the same end, opposite USB-C. The battery, camera and display stay outside.
+The 30 mm fan sits inside the shell. Four pins locate the frame on the red deck. The lid traps it vertically and isolates the intake from the board compartment. Four screws enter from the bottom. The grille, controls and C+ inlay stay within one flat top surface.
 
-[Faceplate](face.step) · [Tray](tray.step) · [Assembled reference](assembly.step) · [Dimensions](dimensions.json) · [Fit report](fit.json) · [Editable design](facet.py)
+**[Assembly STEP](assembly.step)** · [Tray](tray.step) · [Red carrier](face.step) · [Lid](lid.step) · [Model](facet.py) · [Fit results](fit.json)
 
-## Print one of each
+| Property | Nominal design |
+|---|---|
+| Envelope | 64 × 43 × 28.6 mm with fan, excluding leads and feet |
+| Fan | 30 × 30 × 10 mm, 25 mm square pitch, assumed 2.9 mm bores |
+| Retention | Four Ø2.28 mm tapered pins, 2.6 mm insertion, 0.6 mm ceiling gap and 0.24 mm gap to intake lip |
+| Intake | Seven diagonal vents, 352 mm² clear over the 26 mm outlet |
+| Exhaust | Twenty slots of 2.8 × 5.38 mm, 301 mm² combined, plus lower grille and port openings |
+| Case screws | Four M1.6 × 25 mm fully threaded machine screws, low heads up to 3.8 mm diameter and 1.5 mm high |
+| Captive nuts | Four M1.6 hex nuts, 3.2 mm across flats, 1.3 mm thick |
+| Optional sink | Six straight fins, 10 × 10 × 4 mm, 0.2 mm insulating thermal bond |
 
-| Part | Position on the bed | What to check in the slicer |
-| --- | --- | --- |
-| [Face](face.step) | C+ side down, push bosses up | Two free button slots, two small stop shelves per key, open R and U marks |
-| [Tray](tray.step) | Nut pockets down, supports up | Four open nut pockets, clean bridges, clear vents |
+The STEP assembly uses a solid fan envelope, board fasteners and an optional cooler. The renders add the populated board and illustrative rotor. The rotor, wiring, connectors and tolerances must be checked physically. Fan screws supplied with the motor are unused.
 
-<p align="center"><img src="renders/print.png" width="490" alt="Both parts separately in print orientation with interior features facing up"></p>
+## Gallery
 
-Import the parts separately in millimetres at 100% in a STEP-capable slicer. Both files are oriented for printing. Keep the assembled reference out of the print job. Use ordinary nonconductive PETG, especially for the flexible face. Both pieces can be the same colour.
+| Controls and intake | Camera and LCD exits |
+| :---: | :---: |
+| ![Top controls](renders/controls.png) | ![Ribbon exits](renders/ribbons.png) |
+| **Display side** | **Underside** |
+| ![Display side](renders/display.png) | ![Tray and fasteners](renders/underside.png) |
+| **USB and battery access** | **Three printed pieces** |
+| ![USB end](renders/ports.png) | ![Print orientations](renders/print.png) |
 
-Start with a 0.4 mm nozzle, 0.20 mm layers, three walls, four top and bottom layers and 15–20% infill. Allow 100 × 100 mm of bed per part. Preview with supports off. Check the short bridges over the nut pockets and button stops. Keep supports out of the moving slots. Adjust first-layer compensation if the 0.64 mm stencil strokes or the 0.78 mm side gaps close up. Each arm is 1.20 mm thick.
+![Assembly order](renders/exploded.png)
 
-The two closed solids total 11.64 cm³. At an assumed density of 1.27 g/cm³ that is 14.8 g of solid PETG. Actual consumption depends on the slicer, material and brim. The 16.8 mm height excludes screw heads, headers and cables.
+## Printing and inspection
+
+The three part files are already oriented for printing. Print tray floor down, red carrier skirt down, lid top down. The red C+ rises from the carrier through a matching lid opening. Use an insulating material qualified for the measured temperatures under sustained clamping load. Start with a 0.4 mm nozzle, 0.2 mm layers and a fit coupon for the pins, sliding nuts, cable eye, logo and bores. Use removable supports under the carrier deck and inspect all bridges and captive nut slots. Clear the flexures, deburr the holes and remove debris. No print or thermal life test has been completed.
+
+<p align="center"><img width="440" src="renders/exploded.png" alt="Lid, fan, red carrier, PCB and tray separated vertically"></p>
 
 ## Assembly
 
-<p align="center"><img src="renders/exploded.png" width="530" alt="Red face, Ion N6 and black tray separated vertically in assembly order"></p>
+1. Disconnect both supplies. Compare the actual [Micro Ohm fan](https://microohm-eg.com/cooling-fan-5v-for-raspberry-pi-3010-3x3-cm2/) with the frame, bore, rotor and cable gauges. Use the correct screw length measured from under the head. Insert each nut sideways from the center of the lid into the slot in its corner post. Confirm seating and thread engagement without bottoming.
+2. Place the PCB USB-C left in the tray. Connect and latch the camera ribbon with the upper parts removed. Use the lower opening for the display latch. Leave tall headers out. Check the actual flex bends and plug clearance. The microphone is in the air stream.
+3. If used, attach the small sink to U2 with its channels along the length of the board. Keep the insulating bond and metal clear of adjacent parts. Keep U33 and U34 uncovered. The bare-chip option omits the sink and film.
+4. Lower the red deck straight down over the board. Seat the fan on all four pins, with airflow into the deck and outlet toward U2. Use a narrow tie under the red bridge to strain-relieve the lead and exit through the adjacent lid notch. Avoid the blade path and leave a small service loop outside.
+5. Fit the lid over the logo and plungers. Check the motor frame is captive. Keep the rotor clear of the inlet lip, including when displaced or vibrating. Reject excessive play or bowing. While supporting all three sections, insert the four screws from below. Tighten diagonally until the seams close without force. Do not clamp the fan bearings or bow the board.
+6. Press the free end of each key with power off. One mark indicates RESET and two indicate USER. Confirm both release independently with a meter. Static switch gap is 0.311 mm. The separate flexure stops have a 0.45 mm gap at their own location. Measure actual tip travel. Check for binding, creep and fatigue.
+7. Power the fan first from an independent protected 5 V supply. Do not use raw USB, a GPIO or 3.3 V. Verify polarity, start current and direction. Leave space below the tray and around the intake and exhausts. Keep battery cells away from hot exhaust.
 
-1. Disconnect all power. Prepare four **M1.6 × 16 mm** fully threaded machine screws with low heads up to 3.8 mm across, and four **M1.6 hex nuts**, nominally 3.2 mm across flats and 1.3 mm thick. Use under-head screw length. Earlier 20 mm fasteners can protrude through this tray.
-2. Check that each screw clears its printed bore. Seat the nuts in the outside pockets of the black tray. Hold them with removable tape while turning the tray over.
-3. Set the board on the four supports, with USB-C on the left, the battery socket along the far edge and the narrow camera connector facing up. Align every mounting hole. Check the fit without force.
-4. Lower the red face straight down over the headers. Start all four screws from the top. Tighten diagonally until snug. Stop if the seam stays open, a screw projects below the tray or the board bows.
-5. Test each button unpowered. Check switch continuity at rest, while pressing and after release. Each switch should close only while its own key is pressed. Check cable seating before applying power.
+## Cooling and service
 
-## Controls
+[Micro Ohm](https://microohm-eg.com/cooling-fan-5v-for-raspberry-pi-3010-3x3-cm2/) gives 7,000 RPM ±10% and 90 mA maximum operating current. Delivered airflow against the case pressure, start and jam currents and bearing life remain unknown. The two-wire motor has no speed feedback to Ion. Measure flow, power, temperatures, noise and vibration with the actual camera and display. Check both cooler configurations, blocked vents, loss of fan power and hot restart under controlled supervision. This engineering grille carries no finger-protection or ingress rating. The PCB has no fan-failure interlock.
 
-![Installed front with the control arms, GPIO rows and camera window](renders/controls.png)
+## Reproducibility
 
-Press the **left tip** of either arm next to its letter. **R** operates RESET. **U** operates the firmware-defined USER input. The letters stay fixed. The small round opening above the C+ mark exposes the status LED. The other round opening beside the grille serves the microphone.
-
-The calculated gap above each actuator is 0.31 mm. The travel stops sit 0.70 mm below the arms. Print dimensions and screw tension affect this clearance. If either switch stays pressed, remove the lid and inspect the bosses, thin slots and seating surfaces.
-
-## Plug and ribbon access
-
-| USB-C and battery | Camera above and display below |
-| :---: | :---: |
-| ![USB and JST openings](renders/ports.png) | ![Shared ribbon exit end](renders/ribbons.png) |
-
-With power off, insert the battery plug straight through the side aperture. Verify CN2 pin 1 is VBAT and pin 2 is GND. Confirm polarity on the actual lead. Allow room outside for the wire bend and removal.
-
-Open each ribbon latch from the cable side. Feed the flex straight in, check pin 1 and the contact face, then close the latch evenly. J1 uses bottom contacts. Leave slack and support the board while turning it over to connect J2. Remove the face or tray for easier access if needed. Avoid forcing the latch with a tool.
-
-| Display service opening | Underside and nut recesses |
-| :---: | :---: |
-| ![Underside aligned with USB-C on the right](renders/display.png) | ![Bottom oblique view](renders/underside.png) |
-
-## Nominal CAD checks
-
-| Feature | Measured or specified value |
-| --- | --- |
-| Mount rectangle | 51.95 × 31.15 mm, four printed Ø2.10 mm bores |
-| Header windows | 30.95 × 4.15 and 41.11 × 4.15 mm |
-| USB-C | 13.50 × 7.50 mm plug gauge, 0.95 mm minimum clearance to case |
-| Battery | 9.00 × 6.50 mm plug gauge, 0.61 mm minimum clearance |
-| Camera | 16.30 mm opening, 11.55 mm straight flex gauge, 0.425 mm minimum clearance to vertical service gauge |
-| Display | 26.50 mm main opening, 26.32 mm locally between nut collars, 0.42 mm minimum clearance to service gauge |
-| Board fit | 158 component envelopes checked, 0.31 mm at switches, 0.61 mm minimum elsewhere |
-| Shells | Two separate valid solids, no overlap, both print files reimported and checked |
-
-The [fit report](fit.json) uses the assembled coordinates and the modeled component and service envelopes. Straight gauges do not capture every plug, fingertip, cable bend or moving latch. These are CAD results. The design still needs a physical fit test, button cycling and temperature checks. The case is ventilated and provides no liquid or dust seal.
-
-## Adapt the design
-
-Run `python3 facet.py` with CadQuery 2.8.0 to regenerate both parts, the case assembly and the dimension report in `build/`. The origin is on the tray exterior beneath the centre of the mounting rectangle. Positive X points to the ribbon exits, positive Y toward the battery edge. The [board drawings](../../docs/Ion-N6-Datasheet.pdf#page=47) use a different datum. Recheck clearances after changes. The fit report covers this release only.
-
-Coulomb Team · Designed by Anas Wagih · Facet revision 01
+Run `python facet.py` then `python verify.py` in this directory with CadQuery 2.8. The digital fit uses the stepped 57 × 35 mm outline, 211 component envelopes, four board bores, the fan frame, fasteners, cooler and six static access gauges. J1 latch service assumes the upper parts are removed. The bondline touches U2 intentionally. The results exclude dimensional variation, moving harnesses, board flex and fatigue.

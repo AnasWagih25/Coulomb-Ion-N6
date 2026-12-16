@@ -62,13 +62,15 @@ The left view separates both component layers from the board. The right view lif
 
 <p align="center"><a href="enclosure/facet/"><img src="enclosure/facet/renders/assembled.png" alt="Ion N6 in the signal red and carbon Facet case" width="650"></a></p>
 
-The 64 × 43 × 16.8 mm enclosure prints in two pieces. Press the upper arm for RESET and the lower arm for USER. Connect USB-C on the left and feed the camera and LCD ribbons from the right. The battery lead enters through the side.
+Facet 3010 keeps the fan inside a flat graphite lid. The red carrier directs air onto the processor and out through the side vents. The three pieces measure 64 × 43 × 28.6 mm together. Use a separate protected 5 V fan supply.
 
 | USB-C and battery access | Inside the case |
 | :---: | :---: |
 | ![Port view](enclosure/facet/renders/ports.png) | [![Exploded case view](enclosure/facet/renders/exploded.png)](enclosure/facet/) |
 
-**[Print and assembly guide](enclosure/facet/)** · [Face](enclosure/facet/face.step) · [Tray](enclosure/facet/tray.step) · [Fit checks](enclosure/facet/fit.json)
+**[Print and assembly guide](enclosure/facet/)** · [Face](enclosure/facet/face.step) · [Tray](enclosure/facet/tray.step) · [Lid](enclosure/facet/lid.step) · [Fit checks](enclosure/facet/fit.json)
+
+The guide and gallery show the D32 fit study. Check the connector, button and component clearances on your board revision before printing. [Earlier cases](enclosure/#earlier-cases)
 
 ## Read the schematics
 

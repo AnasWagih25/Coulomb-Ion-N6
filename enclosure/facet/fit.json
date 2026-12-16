@@ -1,170 +1,11 @@
 {
-  "fitted_component_count": 158,
-  "units": "mm",
-  "method": "Nominal minimum distance from axis-aligned component envelopes to case solids in assembled coordinates. Plug and service volumes exclude mating component. No physical qualification.",
-  "clearances": {
-    "R24": 4.6486,
-    "Q2": 5.9515,
-    "C53": 6.1945,
-    "U4": 3.3492,
-    "R37": 1.595,
-    "C27": 6.1886,
-    "C6": 6.1945,
-    "C43": 6.1886,
-    "U10": 6.0514,
-    "R28": 3.8756,
-    "R25": 4.2004,
-    "U18": 5.8314,
-    "C13": 6.1886,
-    "C14": 6.1886,
-    "C51": 6.1945,
-    "R38": 0.6103,
-    "U14": 5.4386,
-    "C99": 4.4473,
-    "C72": 6.1886,
-    "C1": 6.1886,
-    "B1": 5.5114,
-    "R15": 6.1886,
-    "C65": 5.8114,
-    "CN2": 1.1104,
-    "J1": 1.225,
-    "C41": 6.1886,
-    "X1": 5.9964,
-    "R23": 3.5858,
-    "R21": 6.1886,
-    "R4": 5.6203,
-    "C52": 6.1945,
-    "C98": 5.3614,
-    "C38": 6.1891,
-    "Q1": 5.9515,
-    "R30": 6.1886,
-    "C59": 6.1114,
-    "R10": 6.1886,
-    "U11": 5.4114,
-    "C58": 6.1114,
-    "U17": 5.6686,
-    "R22": 5.5531,
-    "R29": 6.1886,
-    "R2": 3.2503,
-    "C15": 6.1886,
-    "C75": 6.1886,
-    "U9": 6.1814,
-    "U1": 5.6814,
-    "U12": 4.8926,
-    "C60": 5.0693,
-    "C25": 6.1886,
-    "LED1": 4.5723,
-    "C74": 6.1886,
-    "R6": 6.1886,
-    "C101": 6.1114,
-    "SW1": 0.3114,
-    "MIC1": 5.6104,
-    "C23": 6.1114,
-    "C63": 4.0248,
-    "C24": 6.1886,
-    "C73": 6.1114,
-    "B2": 5.5114,
-    "C26": 6.1886,
-    "R9": 6.1886,
-    "R26": 3.8225,
-    "USBC1": 2.5212,
-    "R7": 6.1886,
-    "C7": 6.1114,
-    "C56": 6.1886,
-    "U3": 3.363,
-    "C55": 6.1893,
-    "C32": 6.185,
-    "R20": 5.0771,
-    "R14": 6.1886,
-    "C33": 6.1886,
-    "C10": 6.1945,
-    "U2": 5.6119,
-    "C8": 6.1114,
-    "U8": 6.1814,
-    "U21": 5.0614,
-    "R31": 6.1886,
-    "U19": 6.189,
-    "R27": 3.494,
-    "C39": 6.1886,
-    "SW2": 0.3114,
-    "L6": 5.4114,
-    "C57": 6.1886,
-    "U23": 2.275,
-    "C29": 3.6178,
-    "C71": 6.1886,
-    "C64": 5.8114,
-    "U22": 5.6491,
-    "U13": 3.4461,
-    "C100": 4.5715,
-    "C35": 6.1114,
-    "C34": 6.1945,
-    "D1": 4.2496,
-    "C40": 6.1945,
-    "L2": 4.04,
-    "C37": 4.2457,
-    "R5": 4.1665,
-    "R12": 4.285,
-    "C12": 4.2349,
-    "C70": 4.215,
-    "C45": 4.015,
-    "C62": 4.215,
-    "U7": 4.085,
-    "R11": 4.285,
-    "F1": 3.965,
-    "CN1": 2.9335,
-    "C49": 4.015,
-    "U16": 4.315,
-    "C4": 4.215,
-    "C36": 4.2633,
-    "C2": 4.215,
-    "D2": 3.965,
-    "C67": 2.915,
-    "C17": 4.215,
-    "C48": 4.015,
-    "C46": 4.015,
-    "L4": 4.045,
-    "C9": 4.015,
-    "C21": 4.215,
-    "R8": 4.285,
-    "C50": 4.015,
-    "C30": 4.2218,
-    "C3": 4.215,
-    "R13": 4.285,
-    "FB1": 4.015,
-    "U15": 4.315,
-    "J2": 1.135,
-    "C19": 4.215,
-    "R16": 4.285,
-    "C69": 3.265,
-    "L5": 4.045,
-    "R17": 4.285,
-    "C28": 4.215,
-    "R18": 4.285,
-    "C61": 2.915,
-    "C66": 2.915,
-    "C31": 4.215,
-    "C44": 4.215,
-    "C18": 4.215,
-    "R1": 4.285,
-    "C47": 4.015,
-    "C22": 4.015,
-    "C11": 4.215,
-    "C5": 4.2168,
-    "L1": 4.015,
-    "C68": 3.715,
-    "C20": 4.215,
-    "C42": 4.215,
-    "C92": 4.015,
-    "R40": 4.285,
-    "R3": 4.285,
-    "C16": 4.2379,
-    "C54": 4.015,
-    "L3": 4.045,
-    "R19": 4.285
-  },
-  "access": {
-    "J1 exterior flex insertion corridor": {
-      "bounds_mm": [
+  "revision": "D32",
+  "boxes": 211,
+  "parts": 14,
+  "port_gauges": [
+    [
+      "J1 exterior flex insertion corridor",
+      [
         [
           27.05,
           -10.875,
@@ -176,11 +17,12 @@
           9.24
         ]
       ],
-      "case_gap": 2.375,
-      "other_component_intersections": []
-    },
-    "J1 latch and vertical service opening": {
-      "bounds_mm": [
+      2.375,
+      "assembled"
+    ],
+    [
+      "J1 latch and vertical service opening",
+      [
         [
           21,
           -12.65,
@@ -192,11 +34,12 @@
           19
         ]
       ],
-      "case_gap": 0.425,
-      "other_component_intersections": []
-    },
-    "J2 exterior flex insertion corridor": {
-      "bounds_mm": [
+      3.8027,
+      "upper parts removed"
+    ],
+    [
+      "J2 exterior flex insertion corridor",
+      [
         [
           27,
           -10.9,
@@ -208,11 +51,12 @@
           5.72
         ]
       ],
-      "case_gap": 2.45,
-      "other_component_intersections": []
-    },
-    "USB plug shoulder": {
-      "bounds_mm": [
+      2.45,
+      "assembled"
+    ],
+    [
+      "USB plug shoulder",
+      [
         [
           -54.55,
           -6.75,
@@ -224,11 +68,12 @@
           13.58
         ]
       ],
-      "case_gap": 0.95,
-      "other_component_intersections": []
-    },
-    "Battery plug": {
-      "bounds_mm": [
+      0.88,
+      "assembled"
+    ],
+    [
+      "Battery plug",
+      [
         [
           -21.36,
           15.54,
@@ -240,11 +85,12 @@
           14.19
         ]
       ],
-      "case_gap": 0.61,
-      "other_component_intersections": []
-    },
-    "LCD latch": {
-      "bounds_mm": [
+      0.5993,
+      "assembled"
+    ],
+    [
+      "LCD latch",
+      [
         [
           20.76,
           -12.74,
@@ -256,8 +102,85 @@
           4.5
         ]
       ],
-      "case_gap": 0.42,
-      "other_component_intersections": []
-    }
-  }
+      0.42,
+      "assembled"
+    ]
+  ],
+  "common_volume_flags": [],
+  "intake_open_mm2": 352.21,
+  "slot_area_mm2": 301.28,
+  "minimum_gaps_mm": [
+    [
+      "tray",
+      "J2",
+      1.135
+    ],
+    [
+      "face",
+      "R38",
+      0.6103
+    ],
+    [
+      "lid",
+      "SW1",
+      0.3114
+    ],
+    [
+      "fan-envelope",
+      "SW1",
+      5.313
+    ],
+    [
+      "bondline",
+      "U4",
+      1.535
+    ],
+    [
+      "sink",
+      "U2",
+      0.2
+    ],
+    [
+      "case-bolt-0",
+      "R46",
+      5.005
+    ],
+    [
+      "case-nut-0",
+      "C119",
+      15.9451
+    ],
+    [
+      "case-bolt-1",
+      "CN2",
+      4.3652
+    ],
+    [
+      "case-nut-1",
+      "CN2",
+      11.7255
+    ],
+    [
+      "case-bolt-2",
+      "J2",
+      2.035
+    ],
+    [
+      "case-nut-2",
+      "J1",
+      14.7109
+    ],
+    [
+      "case-bolt-3",
+      "R38",
+      1.5103
+    ],
+    [
+      "case-nut-3",
+      "U23",
+      15.3068
+    ]
+  ],
+  "exception": "Intended U2 bond excluded from gap ranking",
+  "method": "Nominal axis-aligned component envelopes and KiCad stepped and rounded profile, nominal 1.6 mm. Static gauges only. No tolerance or swept bends."
 }

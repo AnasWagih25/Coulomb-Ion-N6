@@ -1,21 +1,28 @@
 {
-  "units": "mm, mm2, mm3",
+  "units": "mm, mm2 and mm3",
   "design_parameter": {
     "width": 64,
     "depth": 43,
-    "height": 16.8,
-    "roof": 2,
+    "height": 16.0,
+    "fan_x": 8.0,
+    "frame": 30.0,
+    "pitch": 25.0,
+    "fan_h": 10.0,
+    "fan_bore": 2.9,
+    "lid_top": 28.6,
+    "cutout": 26.0,
+    "roof": 1.55,
     "floor": 2,
     "wall": 1.8,
     "board_z": 6.6,
     "pcb": 1.6,
     "bore": 2.1,
-    "nut_flats": 3.5,
-    "nut_depth": 2.4,
-    "head_recess": 0.4,
+    "nut_flats": 3.48,
+    "nut_depth": 1.74,
+    "head_recess": 1.7,
     "spring": 1.2,
     "contact_z": 11.0,
-    "stop_gap": 0.7,
+    "stop_gap": 0.45,
     "seam_z": 7.4,
     "build_area": 100.0
   },
@@ -50,16 +57,12 @@
     ],
     "camera_width": 16.3,
     "lcd_main_width": 26.5,
-    "header_centres": [
-      [
-        2.58,
-        13.82
-      ],
-      [
-        -2.5,
-        -13.82
-      ]
+    "fan_center": [
+      8.0,
+      0
     ],
+    "fan_pitch": 25.0,
+    "rear_slots": 9,
     "microphone": [
       17.1,
       -4.1
@@ -72,8 +75,8 @@
   },
   "geometry": {
     "tray": {
-      "volume": 5678.896,
-      "area": 7176.136,
+      "volume": 5678.618,
+      "area": 7167.084,
       "size": [
         64.0,
         43.0,
@@ -81,12 +84,21 @@
       ]
     },
     "face": {
-      "volume": 5964.539,
-      "area": 8063.08,
+      "volume": 5396.538,
+      "area": 7532.999,
       "size": [
         64.0,
         43.0,
-        9.4
+        20.95
+      ]
+    },
+    "lid": {
+      "volume": 8865.54,
+      "area": 11219.355,
+      "size": [
+        64.0,
+        43.0,
+        17.6
       ]
     }
   }

@@ -1,19 +1,24 @@
-# Ion N6 enclosure
+# Facet 3010 for Ion N6
 
-<p align="center"><a href="facet/"><img src="facet/renders/assembled.png" width="650" alt="Two-piece Facet enclosure for Ion N6"></a></p>
+![Assembled case](facet/renders/assembled.png)
 
-## Facet · current design
+Facet 3010 keeps the fan inside a flat graphite lid. The red carrier directs air onto the processor and out through the side vents. The three pieces measure 64 × 43 × 28.6 mm together. Use a separate protected 5 V fan supply.
 
-The signal red faceplate and carbon tray fit the 57 × 35 mm Ion N6. The case has integral RESET and USER keys, a C+ vent, a side battery inlet and a shared end for both ribbon cables.
+**[Print and assembly guide](facet/)** · [Face](facet/face.step) · [Tray](facet/tray.step) · [Lid](facet/lid.step) · [Fit checks](facet/fit.json)
 
-**[Print and assembly guide](facet/)** · [Faceplate STEP](facet/face.step) · [Tray STEP](facet/tray.step) · [Fit checks](facet/fit.json) · [Editable source](facet/facet.py)
-
-| Button and header access | Camera and display end |
+| Controls and intake | Camera and LCD exits |
 | :---: | :---: |
-| ![Controls](facet/renders/controls.png) | ![Ribbon exits](facet/renders/ribbons.png) |
+| ![Top controls](facet/renders/controls.png) | ![Ribbon exits](facet/renders/ribbons.png) |
+| **Display side** | **Underside** |
+| ![Display side](facet/renders/display.png) | ![Tray and fasteners](facet/renders/underside.png) |
+| **USB and battery access** | **Three printed pieces** |
+| ![USB end](facet/renders/ports.png) | ![Print orientations](facet/renders/print.png) |
 
-Print one face and one tray from **facet/**. Both are supplied exterior down. Use four M1.6 × 16 mm machine screws and four M1.6 nuts.
+![Assembly order](facet/renders/exploded.png)
 
-## Earlier two-piece enclosure
+## Earlier cases
+
+For the [previous two-piece Facet](https://github.com/CoulombOS/Coulomb-Ion-N6/tree/0db7fc1/enclosure/facet), use its matching face, tray and 16 mm screws. The new lid requires the 3010 carrier, tray and 25 mm screws.
+
 
 For replacement parts, the original rounded case remains in `cad/`, `print/`, `renders/` and `source/` with its own `fit.json`. [Original assembly guide and parts](https://github.com/CoulombOS/Coulomb-Ion-N6/tree/6a3c57528d2a4b3ab967b425ef49c33851b74906/enclosure). Keep the original 20 mm fasteners and shells together. The two revisions use different fastener seats and mating edges.
