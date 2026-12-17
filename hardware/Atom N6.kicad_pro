@@ -1,6 +1,6 @@
 {
   "meta": {
-    "filename": "Ion N6.kicad_pro",
+    "filename": "Atom N6.kicad_pro",
     "version": 3
   },
   "schematic": {
@@ -10,8 +10,8 @@
     "legacy_lib_list": [],
     "top_level_sheets": [
       {
-        "filename": "Ion N6.kicad_sch",
-        "name": "Ion N6",
+        "filename": "Atom N6.kicad_sch",
+        "name": "Atom N6",
         "uuid": "00000000-0000-0000-0000-000000000000"
       }
     ]

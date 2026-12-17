@@ -1,32 +1,32 @@
 <p align="center"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/ion-n6-reverse.svg">
-  <img src="images/ion-n6-signature.svg" width="232" alt="Ion N6 by Coulomb">
+  <source media="(prefers-color-scheme: dark)" srcset="images/atom-n6-reverse.svg">
+  <img src="images/atom-n6-signature.svg" width="232" alt="Atom N6 by Coulomb">
 </picture></p>
 <p align="center"><strong>Embedded vision and on-device inference</strong><br>Designed by Coulomb</p>
-<p align="center"><a href="docs/Ion-N6-Datasheet.pdf">Datasheet · Rev 13</a> · <a href="docs/Ion-N6-Schematics.pdf">Schematics</a> · <a href="enclosure/">Enclosure</a> · <a href="LICENSE">CERN-OHL-S-2.0</a></p>
+<p align="center"><a href="docs/Atom-N6-Datasheet.pdf">Datasheet · Rev 13</a> · <a href="docs/Atom-N6-Schematics.pdf">Schematics</a> · <a href="enclosure/">Enclosure</a> · <a href="LICENSE">CERN-OHL-S-2.0</a></p>
 
-<p align="center"><img src="images/ion-n6-hero.png" alt="Black Ion N6 board showing the processor, camera connector and USB-C port" width="680"></p>
+<p align="center"><img src="images/atom-n6-hero.png" alt="Black Atom N6 board showing the processor, camera connector and USB-C port" width="680"></p>
 
-# Ion N6 by Coulomb
+# Atom N6 by Coulomb
 
-Ion N6 is a 57 × 35 mm development board built around the STM32N657. It connects a two-lane CSI-2 camera to an Arm Cortex-M55 processor and Neural-ART accelerator. A parallel RGB port drives a display, while the onboard microphone and motion sensors support audio and movement projects.
+Atom N6 is a 57 × 35 mm development board built around the STM32N657. It connects a two-lane CSI-2 camera to an Arm Cortex-M55 processor and Neural-ART accelerator. A parallel RGB port drives a display, while the onboard microphone and motion sensors support audio and movement projects.
 
 **Coulomb Team** · **Datasheet Rev 13** · **Six schematic sheets**
 
-Start with the [engineering index](docs/Ion-N6-Schematics.pdf). Follow the section codes to trace a circuit, or use the J5 table to map an expansion contact to its STM32N6 ball.
+Start with the [engineering index](docs/Atom-N6-Schematics.pdf). Follow the section codes to trace a circuit, or use the J5 table to map an expansion contact to its STM32N6 ball.
 
 | Component side · J1 camera | Underside · J2 display |
 | :---: | :---: |
-| ![Ion N6 front with USB-C on the left](images/assembled-top.png) | ![Ion N6 rear with the Coulomb mark and LCD connector on the left](images/assembled-bottom.png) |
+| ![Atom N6 front with USB-C on the left](images/assembled-top.png) | ![Atom N6 rear with the Coulomb mark and LCD connector on the left](images/assembled-bottom.png) |
 
 ## Start here
 
 | Task | Files and datasheet pages |
 | --- | --- |
-| Connect a camera or LCD | [Hardware datasheet](docs/Ion-N6-Datasheet.pdf) · pinouts on pp. 14–15, panel and camera selection on pp. 49–51 |
-| Design a case | [Mechanical drawings and connector clearances](docs/Ion-N6-Datasheet.pdf#page=47) · pp. 47–48 |
+| Connect a camera or LCD | [Hardware datasheet](docs/Atom-N6-Datasheet.pdf) · pinouts on pp. 14–15, panel and camera selection on pp. 49–51 |
+| Design a case | [Mechanical drawings and connector clearances](docs/Atom-N6-Datasheet.pdf#page=47) · pp. 47–48 |
 | Read the sensors | [Arduino IMU driver and integration notes](firmware/arduino/) · pp. 18 and 52–53 |
-| Bring up a board | [Six schematic sheets](docs/Ion-N6-Schematics.pdf) · SWD, USB and power on pp. 17 and 54 |
+| Bring up a board | [Six schematic sheets](docs/Atom-N6-Schematics.pdf) · SWD, USB and power on pp. 17 and 54 |
 
 ## Hardware
 
@@ -50,7 +50,7 @@ IMX335 camera ── CSI-2 ──> STM32N657 ── RGB565 ──> LCD
 
 With the component side up and USB-C on the left, both flex cables enter from the right. Flip the board to reach J2. BOOT0 has a 10 kΩ pull-down at R40.
 
-## Inside Ion N6
+## Inside Atom N6
 
 | Board assembly | Processor and connectors |
 | :---: | :---: |
@@ -60,7 +60,7 @@ The left view separates both component layers from the board. The right view lif
 
 ## Facet enclosure
 
-<p align="center"><a href="enclosure/facet/"><img src="enclosure/facet/renders/assembled.png" alt="Ion N6 in the signal red and carbon Facet case" width="650"></a></p>
+<p align="center"><a href="enclosure/facet/"><img src="enclosure/facet/renders/assembled.png" alt="Atom N6 in the signal red and carbon Facet case" width="650"></a></p>
 
 Facet 3010 keeps the fan inside a flat graphite lid. The red carrier directs air onto the processor and out through the side vents. The three pieces measure 64 × 43 × 28.6 mm together. Use a separate protected 5 V fan supply.
 
@@ -74,16 +74,16 @@ The guide and gallery show the D32 fit study. Check the connector, button and co
 
 ## Read the schematics
 
-Browse the [six-page circuit reference](docs/Ion-N6-Schematics.pdf) or open the [schematic sources](hardware/) in KiCad. Keep the symbol libraries and page template alongside the sheets.
+Browse the [six-page circuit reference](docs/Atom-N6-Schematics.pdf) or open the [Atom N6 project](hardware/Atom%20N6.kicad_pro) in KiCad. Keep the symbol libraries and page template alongside the sheets.
 
 | Sheet | Circuit | Start here |
 | :--- | :--- | :--- |
-| [00](docs/Ion-N6-Schematics.pdf#page=1) | Engineering index | Signal paths and sheet navigation |
-| [01](docs/Ion-N6-Schematics.pdf#page=2) | STM32N6 and memory | U2, clocks, BOOT0, octal NOR and PSRAM |
-| [02](docs/Ion-N6-Schematics.pdf#page=3) | Camera and connectors | J1, J2, CN1, FH1, CSI filters and backlight |
-| [03](docs/Ion-N6-Schematics.pdf#page=4) | Power and USB-C | Charging, source selection and regulated rails |
-| [04](docs/Ion-N6-Schematics.pdf#page=5) | Sensors and controls | Microphone, IMU, magnetometer, buttons and RGB LED |
-| [05](docs/Ion-N6-Schematics.pdf#page=6) | UART and expansion | J5 signals and MCU ball assignments |
+| [00](docs/Atom-N6-Schematics.pdf#page=1) | Engineering index | Signal paths and sheet navigation |
+| [01](docs/Atom-N6-Schematics.pdf#page=2) | STM32N6 and memory | U2, clocks, BOOT0, octal NOR and PSRAM |
+| [02](docs/Atom-N6-Schematics.pdf#page=3) | Camera and connectors | J1, J2, CN1, FH1, CSI filters and backlight |
+| [03](docs/Atom-N6-Schematics.pdf#page=4) | Power and USB-C | Charging, source selection and regulated rails |
+| [04](docs/Atom-N6-Schematics.pdf#page=5) | Sensors and controls | Microphone, IMU, magnetometer, buttons and RGB LED |
+| [05](docs/Atom-N6-Schematics.pdf#page=6) | UART and expansion | J5 signals and MCU ball assignments |
 
 The schematics passed electrical rules checking. All 219 nets and 762 pin connections match the previous revision. Camera and USB signal quality, supply sequencing and thermal margins still need bench testing.
 
@@ -95,4 +95,4 @@ The onboard IMU uses the 7-bit I²C address `0x6B`. Its identity register return
 
 ## License
 
-The Ion N6 schematics are published under the [CERN Open Hardware Licence Version 2 — Strongly Reciprocal](LICENSE). See the [notices](NOTICE.md) for attribution.
+The Atom N6 schematics are published under the [CERN Open Hardware Licence Version 2 — Strongly Reciprocal](LICENSE). See the [notices](NOTICE.md) for attribution.

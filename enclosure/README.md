@@ -1,4 +1,4 @@
-# Facet 3010 for Ion N6
+# Facet 3010 for Atom N6
 
 ![Assembled case](facet/renders/assembled.png)
 

@@ -1,6 +1,6 @@
 # Facet 3010 • flush intake
 
-**Ion N6 D32 · 17 December 2026 · Engineering fit study**
+**Atom N6 D32 · 17 December 2026 · Engineering fit study**
 
 <p align="center"><img width="670" src="renders/assembled.png" alt="Graphite lid with flush diagonal air slots and an inset C+ mark above a red exhaust band and black tray"></p>
 
@@ -51,7 +51,7 @@ The three part files are already oriented for printing. Print tray floor down, r
 
 ## Cooling and service
 
-[Micro Ohm](https://microohm-eg.com/cooling-fan-5v-for-raspberry-pi-3010-3x3-cm2/) gives 7,000 RPM ±10% and 90 mA maximum operating current. Delivered airflow against the case pressure, start and jam currents and bearing life remain unknown. The two-wire motor has no speed feedback to Ion. Measure flow, power, temperatures, noise and vibration with the actual camera and display. Check both cooler configurations, blocked vents, loss of fan power and hot restart under controlled supervision. This engineering grille carries no finger-protection or ingress rating. The PCB has no fan-failure interlock.
+[Micro Ohm](https://microohm-eg.com/cooling-fan-5v-for-raspberry-pi-3010-3x3-cm2/) gives 7,000 RPM ±10% and 90 mA maximum operating current. Delivered airflow against the case pressure, start and jam currents and bearing life remain unknown. The two-wire motor has no speed feedback to Atom N6. Measure flow, power, temperatures, noise and vibration with the actual camera and display. Check both cooler configurations, blocked vents, loss of fan power and hot restart under controlled supervision. This engineering grille carries no finger-protection or ingress rating. The PCB has no fan-failure interlock.
 
 ## Reproducibility
 

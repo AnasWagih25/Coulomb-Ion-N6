@@ -1,4 +1,4 @@
-"""Coulomb Ion N6 • Facet 3010. Millimetres. Origin on table under mount rectangle centre.
+"""Coulomb Atom N6 • Facet 3010. Millimetres. Origin on table under mount rectangle centre.
 X points toward both ribbons, Y toward the battery. Requires CadQuery 2.8.
 """
 import cadquery as cq, math, json
