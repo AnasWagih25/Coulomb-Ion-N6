@@ -1,5 +1,7 @@
 # Facet 3010 for Atom N6
 
+> **Fit study for the earlier D32 board.** The CAD files, renders and fit results predate the [revision 14 prototype](../docs/Atom-N6-Datasheet.pdf#page=47). Check the CN2 housing and cable bend, U28 height, USB-C access, buttons and both ribbon paths before printing. Power the fan separately.
+
 ![Assembled case](facet/renders/assembled.png)
 
 Facet 3010 keeps the fan inside a flat graphite lid. The red carrier directs air onto the processor and out through the side vents. The three pieces measure 64 × 43 × 28.6 mm together. Use a separate protected 5 V fan supply.

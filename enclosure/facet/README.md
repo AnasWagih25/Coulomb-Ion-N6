@@ -1,5 +1,7 @@
 # Facet 3010 • flush intake
 
+> **Fit study for the earlier D32 board.** The CAD files, renders and fit results predate the [revision 14 prototype](../../docs/Atom-N6-Datasheet.pdf#page=47). Check the CN2 housing and cable bend, U28 height, USB-C access, buttons and both ribbon paths before printing. Power the fan separately.
+
 **Atom N6 D32 · 17 December 2026 · Engineering fit study**
 
 <p align="center"><img width="670" src="renders/assembled.png" alt="Graphite lid with flush diagonal air slots and an inset C+ mark above a red exhaust band and black tray"></p>
